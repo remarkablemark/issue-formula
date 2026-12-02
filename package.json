@@ -19,8 +19,8 @@
     "test": "npm run test:ci --workspace=frontend"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@forge/cli": "16.0.0",
     "eslint": "10.16.0",
