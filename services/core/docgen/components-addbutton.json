@@ -1,0 +1,665 @@
+{
+  "components": {
+    "components-addbutton": {
+      "id": "components-addbutton",
+      "path": "./src/components/AddButton.stories.tsx",
+      "name": "AddButton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AddButton",
+        "exportName": "AddButton",
+        "filePath": "../frontend/src/shared/AddButton.tsx",
+        "props": {
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Set the button to autofocus on mount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonBaseProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "isDisabled": {
+            "name": "isDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disable the button to prevent user interaction.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonBaseProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "isSelected": {
+            "name": "isSelected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Indicates that the button is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonBaseProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "testId": {
+            "name": "testId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A unique string that appears as data attribute `data-testid` in the rendered code, serving as a hook for automated tests.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonBaseProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "analyticsContext": {
+            "name": "analyticsContext",
+            "required": false,
+            "type": {
+              "name": "Record<string, any>"
+            },
+            "description": "Additional information to be included in the `context` of Atlaskit analytics events that come from button. See [the pressable or anchor primitive code examples](https://atlassian.design/components/primitives/anchor/examples#atlaskit-analytics) for more information.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonBaseProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "interactionName": {
+            "name": "interactionName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "An optional name used to identify the button to interaction content listeners. By default, button fires React UFO (Unified Frontend Observability) press interactions for available listeners. This helps Atlassian measure performance and reliability. See [the pressable or anchor primitive code examples](https://atlassian.design/components/primitives/anchor/examples#react-ufo-press-interactions) for more information.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonBaseProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLButtonElement>"
+            },
+            "description": "Handler called on blur.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLButtonElement>"
+            },
+            "description": "Handler called on focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(e: MouseEvent<HTMLButtonElement, MouseEvent>, analyticsEvent: UIAnalyticsEvent) => void"
+            },
+            "description": "Handler called on click. You can use the second argument to fire Atlaskit analytics events on custom channels. They could then be routed to GASv3 analytics. See the pressable or anchor primitive code examples for information on [firing Atlaskit analytics events](https://atlassian.design/components/primitives/pressable/examples#atlaskit-analytics) or [routing these to GASv3 analytics](https://atlassian.design/components/primitives/pressable/examples#gasv3-analytics).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AdditionalHTMLElementPropsExtender",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "undefined"
+            },
+            "description": "Defines a string value that labels the current element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              },
+              {
+                "name": "AriaAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "appearance": {
+            "name": "appearance",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"primary\" | \"rovo\" | \"discovery\" | \"subtle\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"rovo\""
+                },
+                {
+                  "value": "\"discovery\""
+                },
+                {
+                  "value": "\"subtle\""
+                }
+              ]
+            },
+            "description": "The button style variation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          },
+          "isTooltipDisabled": {
+            "name": "isTooltipDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Prevents a tooltip with the label text from showing. Use sparingly, as most icon-only buttons benefit from a tooltip or some other text clarifying the action.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Provide an accessible label, often used by screen readers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              }
+            ]
+          },
+          "shape": {
+            "name": "shape",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"circle\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"circle\""
+                }
+              ]
+            },
+            "description": "Set the shape of the icon, defaults to square with rounded corners.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              }
+            ]
+          },
+          "spacing": {
+            "name": "spacing",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"compact\" | \"default\"",
+              "value": [
+                {
+                  "value": "\"compact\""
+                },
+                {
+                  "value": "\"default\""
+                }
+              ]
+            },
+            "description": "Controls the amount of padding in the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              }
+            ]
+          },
+          "tooltip": {
+            "name": "tooltip",
+            "required": false,
+            "type": {
+              "name": "Partial<Omit<TooltipProps, \"children\">>"
+            },
+            "description": "Props passed down to the Tooltip component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonIconButtonProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/icon/types.d.ts"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Conditionally show a spinner over the top of a button",
+            "defaultValue": null,
+            "parent": {
+              "name": "AdditionalButtonVariantProps",
+              "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/@atlaskit/button/dist/types/new-button/variants/types.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "Set the button to autofocus on mount.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isDisabled": {
+          "name": "isDisabled",
+          "description": "Disable the button to prevent user interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isSelected": {
+          "name": "isSelected",
+          "description": "Indicates that the button is selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "testId": {
+          "name": "testId",
+          "description": "A unique string that appears as data attribute `data-testid` in the rendered code, serving as a hook for automated tests.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "analyticsContext": {
+          "name": "analyticsContext",
+          "description": "Additional information to be included in the `context` of Atlaskit analytics events that come from button. See [the pressable or anchor primitive code examples](https://atlassian.design/components/primitives/anchor/examples#atlaskit-analytics) for more information.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, any>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, any>"
+            }
+          }
+        },
+        "interactionName": {
+          "name": "interactionName",
+          "description": "An optional name used to identify the button to interaction content listeners. By default, button fires React UFO (Unified Frontend Observability) press interactions for available listeners. This helps Atlassian measure performance and reliability. See [the pressable or anchor primitive code examples](https://atlassian.design/components/primitives/anchor/examples#react-ufo-press-interactions) for more information.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Handler called on blur.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "Handler called on focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLButtonElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLButtonElement>"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Handler called on click. You can use the second argument to fire Atlaskit analytics events on custom channels. They could then be routed to GASv3 analytics. See the pressable or anchor primitive code examples for information on [firing Atlaskit analytics events](https://atlassian.design/components/primitives/pressable/examples#atlaskit-analytics) or [routing these to GASv3 analytics](https://atlassian.design/components/primitives/pressable/examples#gasv3-analytics).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: MouseEvent<HTMLButtonElement, MouseEvent>, analyticsEvent: UIAnalyticsEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: MouseEvent<HTMLButtonElement, MouseEvent>, analyticsEvent: UIAnalyticsEvent) => void"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Defines a string value that labels the current element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "undefined"
+            }
+          }
+        },
+        "appearance": {
+          "name": "appearance",
+          "description": "The button style variation.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"primary\" | \"rovo\" | \"discovery\" | \"subtle\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "primary",
+              "rovo",
+              "discovery",
+              "subtle"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"primary\" | \"rovo\" | \"discovery\" | \"subtle\""
+            }
+          }
+        },
+        "isTooltipDisabled": {
+          "name": "isTooltipDisabled",
+          "description": "Prevents a tooltip with the label text from showing. Use sparingly, as most icon-only buttons benefit from a tooltip or some other text clarifying the action.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Provide an accessible label, often used by screen readers.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "shape": {
+          "name": "shape",
+          "description": "Set the shape of the icon, defaults to square with rounded corners.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"circle\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "circle"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"circle\""
+            }
+          }
+        },
+        "spacing": {
+          "name": "spacing",
+          "description": "Controls the amount of padding in the button.",
+          "type": {
+            "required": false,
+            "raw": "\"compact\" | \"default\"",
+            "name": "enum",
+            "value": [
+              "compact",
+              "default"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"compact\" | \"default\""
+            }
+          }
+        },
+        "tooltip": {
+          "name": "tooltip",
+          "description": "Props passed down to the Tooltip component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Omit<TooltipProps, \"children\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Omit<TooltipProps, \"children\">>"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "Conditionally show a spinner over the top of a button",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

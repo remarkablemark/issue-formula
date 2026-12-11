@@ -1,0 +1,47 @@
+{
+  "components": {
+    "ui-edit": {
+      "id": "ui-edit",
+      "name": "Edit",
+      "path": "./src/ui/Edit.stories.tsx",
+      "import": "import Edit from '../../../frontend/src/edit/Edit';",
+      "stories": {
+        "ui-edit--blank": {
+          "id": "ui-edit--blank",
+          "name": "Blank",
+          "snippet": "const Blank = () => <Edit />;",
+          "template": [
+            "const Blank = () => <Edit",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "ui-edit--filled": {
+          "id": "ui-edit--filled",
+          "name": "Filled",
+          "snippet": "const Filled = () => <Edit />;",
+          "template": [
+            "const Filled = () => <Edit",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
