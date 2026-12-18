@@ -1,0 +1,39 @@
+{
+  "v": 1,
+  "components": {
+    "components-addbutton": {
+      "id": "components-addbutton",
+      "name": "AddButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-addbutton.json#/components/components-addbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-addbutton.json#/components/components-addbutton"
+      }
+    },
+    "ui-edit": {
+      "id": "ui-edit",
+      "name": "Edit",
+      "docgen": {
+        "$ref": "../services/core/docgen/ui-edit.json#/components/ui-edit"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/ui-edit.json#/components/ui-edit"
+      }
+    },
+    "ui-view": {
+      "id": "ui-view",
+      "name": "View",
+      "docgen": {
+        "$ref": "../services/core/docgen/ui-view.json#/components/ui-view"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/ui-view.json#/components/ui-view"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}
