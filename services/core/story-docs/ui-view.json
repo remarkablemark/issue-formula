@@ -1,0 +1,38 @@
+{
+  "components": {
+    "ui-view": {
+      "id": "ui-view",
+      "name": "View",
+      "path": "./src/ui/View.stories.tsx",
+      "import": "import View from '../../../frontend/src/view/View';",
+      "stories": {
+        "ui-view--default": {
+          "id": "ui-view--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <View\n    data={[\n      {\n        label: 'One Hundredth',\n        value: '0.01',\n      },\n      {\n        label: 'One Tenth',\n        value: '0.1',\n      },\n      {\n        label: 'Zero',\n        value: '0',\n      },\n      {\n        label: 'One Hundred',\n        value: '100',\n      },\n      {\n        label: 'One Thousand',\n        value: '1000',\n      },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <View",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[\n      {\n        label: 'One Hundredth',\n        value: '0.01',\n      },\n      {\n        label: 'One Tenth',\n        value: '0.1',\n      },\n      {\n        label: 'Zero',\n        value: '0',\n      },\n      {\n        label: 'One Hundred',\n        value: '100',\n      },\n      {\n        label: 'One Thousand',\n        value: '1000',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

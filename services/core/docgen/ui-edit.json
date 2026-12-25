@@ -1,0 +1,17 @@
+{
+  "components": {
+    "ui-edit": {
+      "id": "ui-edit",
+      "path": "./src/ui/Edit.stories.tsx",
+      "name": "Edit",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Edit",
+        "exportName": "default",
+        "filePath": "../frontend/src/edit/Edit.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
