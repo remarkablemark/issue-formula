@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-tkvu1Uhr.js";import{t as e}from"./react-dom-DBmQBTDR.js";var n=t((t=>{var n=e();t.createRoot=n.createRoot,t.hydrateRoot=n.hydrateRoot}));export{n as t};

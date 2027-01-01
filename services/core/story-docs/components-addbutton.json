@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-addbutton": {
+      "id": "components-addbutton",
+      "name": "AddButton",
+      "path": "./src/components/AddButton.stories.tsx",
+      "import": "import { AddButton } from '../../../frontend/src/shared/AddButton';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-addbutton--default": {
+          "id": "components-addbutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => <AddButton onClick={fn()} />;",
+          "template": [
+            "const Default = () => <AddButton",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

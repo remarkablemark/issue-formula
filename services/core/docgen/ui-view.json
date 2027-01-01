@@ -1,0 +1,59 @@
+{
+  "components": {
+    "ui-view": {
+      "id": "ui-view",
+      "path": "./src/ui/View.stories.tsx",
+      "name": "View",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "View",
+        "exportName": "default",
+        "filePath": "../frontend/src/view/View.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "{ label: string; value: string; }[]",
+              "element": {
+                "name": "{ label: string; value: string; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "../frontend/src/view/View.tsx"
+            },
+            "declarations": [
+              {
+                "name": "Props",
+                "fileName": "../frontend/src/view/View.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ label: string; value: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ label: string; value: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; value: string; }[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}
